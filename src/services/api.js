@@ -1,6 +1,7 @@
 import axios from 'axios';
 
-const API_BASE_URL = 'http://localhost:3000';
+// Use CRA dev proxy (set in package.json) to avoid CORS during local dev
+const API_BASE_URL = '';
 
 const api = axios.create({
   baseURL: API_BASE_URL,

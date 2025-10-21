@@ -26,6 +26,7 @@
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
+  "proxy": "http://54.82.76.102:3000",
   "eslintConfig": {
     "extends": [
       "react-app",
